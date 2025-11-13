@@ -1,0 +1,14 @@
+name: Deploy
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mock deploy
+        run: echo "Deploying to Render or Mock server..." && sleep 2 && echo "Deployed ✅"
